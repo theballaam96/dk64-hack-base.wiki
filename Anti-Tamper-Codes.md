@@ -8,5 +8,6 @@ This page serves as documentation for this:
 | ------------ | ---------- | ------------------- |
 | 0x8060AC7C - 0x8060B110 | 0x80027678 (Menu Overlay) | `JR $ra` written to the start of `ExecuteScriptInstructions`<br />[Candy's Shop Glitch](https://www.youtube.com/watch?v=UVPX69b1Bc0&ab_channel=TJBlakely) | 
 | 0xB0000454 | 0x8002999C (Menu Overlay) | `JR $ra` written to 0x80671880 <br /> Crash upon loading DK. Would remove collision |
+| 0x80661054 - 0x80661260 | 0x800256D8 (Boss Overlay) | `ADDIU sp, sp, 0x38` written to 0x80627F04 | 
 | 0x80611730 - 0x80611844 | 0x8060AECC | Forces Obj Timer to be 0, Prevents Mobility |
 | 0xA00002E8 | 0x80611788 | ? |
